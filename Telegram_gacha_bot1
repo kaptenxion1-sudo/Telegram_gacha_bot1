@@ -1,0 +1,23 @@
+telegram-gacha-bot/
+│
+├── package.json
+├── package-lock.json
+│
+├── backend/
+│   ├── app.js              # Backend API (Express)
+│   ├── bot.js              # Bot Telegram (INI YANG DIJALANKAN DI RENDER)
+│   ├── db.js               # Koneksi database
+│   ├── gacha.js            # Logic gacha
+│   ├── .env                # ENV (opsional, Render pakai dashboard)
+│   │
+│   └── routes/
+│       ├── auth.js         # Login admin
+│       ├── items.js        # CRUD item gacha
+│       └── gacha.js        # Endpoint gacha & history
+│
+├── frontend/
+│   ├── login.html          # Login admin
+│   ├── admin.html          # Dashboard admin
+│   └── index.html
+│
+└── database.sql            # Struktur database
